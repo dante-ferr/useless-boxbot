@@ -1,0 +1,30 @@
+{
+    "id": "a9c19639-7d13-4cc7-abf1-2cb9946f80b2",
+    "modelName": "GMFolder",
+    "mvc": "1.1",
+    "name": "a9c19639-7d13-4cc7-abf1-2cb9946f80b2",
+    "children": [
+        "29d67b20-e48d-476a-becb-38ad001aa520",
+        "3ce96794-a6aa-4e90-ac93-5fe803a4d221",
+        "0bb4e5f3-dbc7-42dd-9455-267e5fc1703f",
+        "4b8280e7-0501-4691-955f-c2bc7c241f70",
+        "9ec89e29-7878-43b3-a366-3bab6819b909",
+        "2cfcc2d9-15d5-4db7-8578-3dd508edebe5",
+        "ce4ea6bd-c091-4646-a3b1-8aa209335617",
+        "cb5ee148-be93-40f7-9b82-2c9657d36f8d",
+        "a20e16fc-d5a3-404b-84e1-8cbee1b7e7f6",
+        "a5077bb5-9a75-4d7b-afe7-a2dd0221af17",
+        "9a7d6d03-d128-4aeb-84de-467b21164ee3",
+        "e91aa0c3-f0a2-4ec7-83cc-d6ba8f822464",
+        "ac264c8c-1cc1-42f7-87b4-27f397f4f10e",
+        "434bc0ee-1cd5-46e7-8892-4174c72d7ca7",
+        "d9a954a3-43f5-4fad-bf16-aa90cad77127",
+        "4b07bc5c-3c28-41f4-a688-f5ec6e3614ae",
+        "9f8324b5-712a-48ad-ac9e-c5e72056f64e",
+        "d88c0860-232c-400c-a408-4db54b1a14f8"
+    ],
+    "filterType": "GMRoom",
+    "folderName": "rooms",
+    "isDefaultView": false,
+    "localisedFolderName": "ResourceTree_Rooms"
+}
