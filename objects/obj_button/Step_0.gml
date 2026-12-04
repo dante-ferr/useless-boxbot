@@ -14,7 +14,7 @@ if (mouse_on)
 	if (mouse_click)
 	{
 		#region function
-		switch(function)
+		switch(button_function)
 		{
 			case "start_level":
 				destiny = asset_get_index("rm_level_" + string(global.current_level))

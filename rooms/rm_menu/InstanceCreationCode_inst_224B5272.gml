@@ -1,3 +1,3 @@
-function = "start_level"
+button_function = "start_level"
 
 txt = 6

@@ -95,7 +95,7 @@ Everything below comes from the GML in this repository:
 
 - **Project format:** GameMaker Studio 2 **v2.2.x** (`.yyp` with `"mvc": "1.0"` resources and GUID-named sprite frames, from before the 2.3 project format). The project file doesn't record the exact IDE build.
 - **GameMaker Studio 2 v2.2.x:** opens as-is.
-- **GameMaker 2.3 / LTS and newer:** the IDE offers to convert the project when you open it. A local copy converted with **IDE 2.3.1.542** shows that one manual fix is needed after conversion: `obj_button` uses a variable named `function`, which became a reserved keyword in 2.3. Rename it (for example to `fct`) in `obj_button/Create_0.gml` and `obj_button/Step_0.gml`. Recent GameMaker releases may not import 2.2 projects directly; if so, convert it in GameMaker LTS first.
+- **GameMaker 2.3 / LTS and newer:** the IDE offers to convert the project when you open it. The only blocker found when a local copy was converted with **IDE 2.3.1.542** was an instance variable named `function` in `obj_button` (a reserved keyword since 2.3). It has since been renamed to `button_function` in `obj_button/Create_0.gml`, `obj_button/Step_0.gml` and the four menu-button creation-code files in `rooms/rm_menu/`, so no manual fix is needed after conversion. Recent GameMaker releases may not import 2.2 projects directly; if so, convert it in GameMaker LTS first.
 - Target platform used for release: Windows, 60 FPS, 683×384 view scaled to 1366×768.
 
 ## Development period

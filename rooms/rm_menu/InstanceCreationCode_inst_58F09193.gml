@@ -1,2 +1,2 @@
 txt = 7
-function = "reset_progress"
+button_function = "reset_progress"

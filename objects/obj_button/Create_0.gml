@@ -3,7 +3,7 @@
 
 txt = noone
 text = ""
-function = ""
+button_function = ""
 
 destiny = 0
 
