@@ -24,7 +24,7 @@ GameMaker is proprietary, so the game itself can't be built in a container or fr
 
 ## About the game
 
-*Useless Boxbot* is a short 2D pixel-art puzzle-platformer made in GameMaker Studio 2 for the **first NoNeJam**, the one-week game jam of the NoNe GameMaker course community, in June 2020. It was published on GameJolt on 22/06/2020 ([gamejolt.com/games/useless_boxbot/509060](https://gamejolt.com/games/useless_boxbot/509060), Windows build, playable there); the first package is called *"Game Jam Edition"*.
+*Useless Boxbot* is a short 2D pixel-art puzzle-platformer made in GameMaker Studio 2 for the **first NoNeJam**, the one-week game jam of the NoNe GameMaker course community, in June 2020, where it **won 2nd place**. It was published on GameJolt on 22/06/2020 ([gamejolt.com/games/useless_boxbot/509060](https://gamejolt.com/games/useless_boxbot/509060), Windows build, playable there); the first package is called *"Game Jam Edition"*.
 
 Why "first": the page carries the `#nonejam` tag, and the later editions ran on itch.io after it: [NoNeJam 2](https://itch.io/jam/nonejam2) (9–19 Jan 2021) and [NoNeJam 3](https://itch.io/jam/nonejam-3) (3–13 Jul 2021).
 
